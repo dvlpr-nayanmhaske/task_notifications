@@ -11,7 +11,9 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Home"),
+        title: const Text(
+          "Home",
+        ),
         centerTitle: true,
         elevation: 2,
       ),
@@ -28,7 +30,9 @@ class HomeScreen extends StatelessWidget {
                   fontWeight: FontWeight.bold,
                 ),
               ),
-              const SizedBox(height: 10),
+              const SizedBox(
+                height: 10,
+              ),
               const Text(
                 "Explore features like deep linking & notifications",
                 textAlign: TextAlign.center,
@@ -69,20 +73,19 @@ class HomeScreen extends StatelessWidget {
                         ),
                       ),
                     ),
-
-                    const SizedBox(height: 16),
-
-                    // 👉 Notification Button
+                    const SizedBox(
+                      height: 16,
+                    ),
                     SizedBox(
                       width: double.infinity,
                       child: FilledButton.icon(
                         onPressed: () {
                           Get.find<NotificationService>().showNotification();
                         },
-                        icon: const Icon(Icons.notifications),
-                        label: const Text("Trigger Notification"),
+                        icon: Icon(Icons.notifications),
+                        label: Text("Trigger Notification"),
                         style: FilledButton.styleFrom(
-                          padding: const EdgeInsets.symmetric(vertical: 14),
+                          padding: EdgeInsets.symmetric(vertical: 14),
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(12),
                           ),
